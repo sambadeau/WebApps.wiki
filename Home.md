@@ -6,4 +6,4 @@ Several databases will need to be made to store one's username, password, as wel
 
 Below is a case diagram detailing what the users can and cannot do along with administration use of the website.
 
-![case](http://imgur.com/pU2CaRI)
+![case](http://imgur.com/pU2CaRI.jpg)
