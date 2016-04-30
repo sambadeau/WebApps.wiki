@@ -14,4 +14,6 @@ Mockup UI:
 
 Login and Main -
 
-![case](http://imgur.com/a/bZhny.jpg)
+![case](http://i.imgur.com/24yuUQ0.png)
+
+![case](http://i.imgur.com/Y0bRobM.png)
