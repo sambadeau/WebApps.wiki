@@ -9,3 +9,9 @@ Below is a case diagram detailing what the users can and cannot do along with ad
 ![case](http://imgur.com/pU2CaRI.jpg)
 
 ![case](http://i.imgur.com/1Eog4fg.jpg)
+
+Mockup UI:
+
+Login and Main -
+
+![case](http://imgur.com/a/bZhny.jpg)
