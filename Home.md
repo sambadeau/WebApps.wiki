@@ -8,5 +8,4 @@ Below is a case diagram detailing what the users can and cannot do along with ad
 
 ![case](http://imgur.com/pU2CaRI.jpg)
 
-
-**![](http://imgur.com/1Eog4fg)**
+![case](http://i.imgur.com/1Eog4fg.jpg)
