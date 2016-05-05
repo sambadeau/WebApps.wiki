@@ -6,7 +6,7 @@ Several databases will need to be made to store one's username, password, as wel
 
 Below is a case diagram detailing what the users can and cannot do along with administration use of the website.
 
-![case](http://i.imgur.com/m3nLpiU.jpg?1)
+![case](http://i.imgur.com/qZtbh9B.jpg?1)
 
 
 As you can see above, our user as select of options and also generated items for them to use. The purpose of the website is to regiment the infamous "Freshman Fifteen" and allow users to have a straightforward amount of exercise to perform each day in order to burn a healthy amount of calories, which our WebApp provides. The admin interface basically allows everything that we can do as developers to do besides actual physical changes to the website.
